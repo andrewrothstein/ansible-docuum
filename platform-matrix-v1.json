@@ -7,12 +7,7 @@
   {
     "OS": "debian",
     "OS_VER": "bookworm",
-    "platforms": "linux/amd64,linux/arm64"
-  },
-  {
-    "OS": "debian",
-    "OS_VER": "trixie",
-    "platforms": "linux/amd64,linux/arm64"
+    "platforms": "linux/amd64"
   },
   {
     "OS": "fedora",
@@ -52,16 +47,11 @@
   {
     "OS": "ubuntu",
     "OS_VER": "jammy",
-    "platforms": "linux/amd64,linux/arm64"
+    "platforms": "linux/amd64"
   },
   {
     "OS": "ubuntu",
     "OS_VER": "noble",
-    "platforms": "linux/amd64,linux/arm64"
-  },
-  {
-    "OS": "ubuntu",
-    "OS_VER": "resolute",
-    "platforms": "linux/amd64,linux/arm64"
+    "platforms": "linux/amd64"
   }
 ]

@@ -15,7 +15,6 @@ galaxy_info:
     - name: Debian
       versions:
         - bookworm
-        - trixie
     - name: EL
       versions:
         - '10'
@@ -30,5 +29,4 @@ galaxy_info:
       versions:
         - jammy
         - noble
-        - resolute
   role_name: docuum
