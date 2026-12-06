@@ -1,6 +1,8 @@
 ---
 # vars file for docuum
-docuum_os: '{% if ansible_system == "Linux" %}{{ docuum_os_map[ansible_system] }}{{ docuum_os_suffix | default("-gnu") }}{% else %}{{ docuum_os_map[ansible_system] }}{% endif %}'
+# the static musl build is the Linux default: the gnu build of 0.27.4 needs glibc >= 2.39
+# (newer than Debian bookworm, EL 9 and Ubuntu jammy ship); set docuum_os_suffix: -gnu to override
+docuum_os: '{% if ansible_system == "Linux" %}{{ docuum_os_map[ansible_system] }}{{ docuum_os_suffix | default("-musl") }}{% else %}{{ docuum_os_map[ansible_system] }}{% endif %}'
 docuum_arch: '{{ ansible_architecture }}'
 docuum_platform: '{{ docuum_arch }}-{{ docuum_os }}'
 docuum_url: '{{ docuum_mirror }}/v{{ docuum_ver }}/docuum-{{ docuum_platform }}{{ docuum_dotexe | default("") }}'

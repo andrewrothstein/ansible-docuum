@@ -1,6 +1,6 @@
 ---
 # defaults file for docuum
-docuum_ver: 0.25.0
+docuum_ver: 0.27.4
 docuum_os_map:
   Linux: unknown-linux
   Windows: pc-windows-msvc
@@ -77,3 +77,139 @@ docuum_checksums:
     x86_64-unknown-linux-musl: sha256:8c793f00859b4a76033cfd9383c0d0a83e133d62efd36dbeb9448ec1d2762b7e
     # https://github.com/stepchowfun/docuum/releases/download/v0.25.0/docuum-x86_64-pc-windows-msvc.exe
     x86_64-pc-windows-msvc: sha256:8c5eb33d540a2f19ea340330273d8b0027d66964287e43bce26f7f133c3fe901
+  '0.25.1':
+    # https://github.com/stepchowfun/docuum/releases/download/v0.25.1/docuum-aarch64-apple-darwin
+    aarch64-apple-darwin: sha256:5af711efdf2ed6c3c18f3d0cd09fbaca59ae99fd25a4585710ef891cfd807cab
+    # https://github.com/stepchowfun/docuum/releases/download/v0.25.1/docuum-x86_64-apple-darwin
+    x86_64-apple-darwin: sha256:7ed40cd4c91f62eabe69ccb88eb23b4c7791160006efd91cc997b4bbb414120a
+    # https://github.com/stepchowfun/docuum/releases/download/v0.25.1/docuum-aarch64-unknown-linux-gnu
+    aarch64-unknown-linux-gnu: sha256:1b8e4ff44e3fbc4a42ba639938b8128345d897e37dfc00709b871d25f33d878e
+    # https://github.com/stepchowfun/docuum/releases/download/v0.25.1/docuum-x86_64-unknown-linux-gnu
+    x86_64-unknown-linux-gnu: sha256:b4248ef8c4f291e22000672af032b29df5c7623da6edee5d8622fb1233aa81b5
+    # https://github.com/stepchowfun/docuum/releases/download/v0.25.1/docuum-aarch64-unknown-linux-musl
+    aarch64-unknown-linux-musl: sha256:7a1770375238b3a4e713f12856f046b33934996ad94e39791f30ee0af487905f
+    # https://github.com/stepchowfun/docuum/releases/download/v0.25.1/docuum-x86_64-unknown-linux-musl
+    x86_64-unknown-linux-musl: sha256:fbb534505e34c8937eab29ee914ef7115358da8608e10ce70f224b9fc7423e8f
+    # https://github.com/stepchowfun/docuum/releases/download/v0.25.1/docuum-aarch64-pc-windows-msvc.exe
+    aarch64-pc-windows-msvc: sha256:f8ea1bb9f976d40746b9981f966bf2d7bd52beb07676ad20fef99d96db3c6644
+    # https://github.com/stepchowfun/docuum/releases/download/v0.25.1/docuum-x86_64-pc-windows-msvc.exe
+    x86_64-pc-windows-msvc: sha256:36a9bdeb0c5345af1a6adeb8a842a0acc5bcfcf0c5ca43ee47e463ecee4e4a16
+  '0.26.0':
+    # https://github.com/stepchowfun/docuum/releases/download/v0.26.0/docuum-aarch64-apple-darwin
+    aarch64-apple-darwin: sha256:2fc6a45d8a2111fb3e988e002c40f04e754205db81154a5215e0dbb8424d6b4b
+    # https://github.com/stepchowfun/docuum/releases/download/v0.26.0/docuum-x86_64-apple-darwin
+    x86_64-apple-darwin: sha256:e377baabb9c4532a03a2b9f8a6dc6faf8851f4b56df2ae20a6aef2f04e2d5138
+    # https://github.com/stepchowfun/docuum/releases/download/v0.26.0/docuum-aarch64-unknown-linux-gnu
+    aarch64-unknown-linux-gnu: sha256:da5dfb1474fa3e1db96a7717038265ec996021a4761d3b0f388299bcbd618090
+    # https://github.com/stepchowfun/docuum/releases/download/v0.26.0/docuum-x86_64-unknown-linux-gnu
+    x86_64-unknown-linux-gnu: sha256:dad08b479dddb3e5d176ebc09ce48504563a79117c91f6e9e0c7bcbd38dd808d
+    # https://github.com/stepchowfun/docuum/releases/download/v0.26.0/docuum-aarch64-unknown-linux-musl
+    aarch64-unknown-linux-musl: sha256:b1ffbc3dd2e5c9f2b87802c3062f479b9c134bb84f334324cbdc40e37c12e2c3
+    # https://github.com/stepchowfun/docuum/releases/download/v0.26.0/docuum-x86_64-unknown-linux-musl
+    x86_64-unknown-linux-musl: sha256:a452d5b10b43968d084eefe7467ed082014f7e68f32d829d1aee8d4481fdc5a6
+    # https://github.com/stepchowfun/docuum/releases/download/v0.26.0/docuum-aarch64-pc-windows-msvc.exe
+    aarch64-pc-windows-msvc: sha256:c4c51ee5c3e0e9d47761ddc9ae20986acd8373381a95945370f7c680f2be21bc
+    # https://github.com/stepchowfun/docuum/releases/download/v0.26.0/docuum-x86_64-pc-windows-msvc.exe
+    x86_64-pc-windows-msvc: sha256:2250fe9eb89b0af1264359b1293de938efdebcd59a224f6ba69083792242a181
+  '0.26.1':
+    # https://github.com/stepchowfun/docuum/releases/download/v0.26.1/docuum-aarch64-apple-darwin
+    aarch64-apple-darwin: sha256:6e2dee9aefca83e1d437ba5f2c332bc87ec0a967381ec0dd23d4e6118577ecc9
+    # https://github.com/stepchowfun/docuum/releases/download/v0.26.1/docuum-x86_64-apple-darwin
+    x86_64-apple-darwin: sha256:71bb1f18bd904dc0f2743f6d9c023b75edd00bbaa61f7cb1c88a638ddf49abfb
+    # https://github.com/stepchowfun/docuum/releases/download/v0.26.1/docuum-aarch64-unknown-linux-gnu
+    aarch64-unknown-linux-gnu: sha256:b37212fa50051e14136611e59838fa692d2f1cd267dbc544894a1c9de961f09b
+    # https://github.com/stepchowfun/docuum/releases/download/v0.26.1/docuum-x86_64-unknown-linux-gnu
+    x86_64-unknown-linux-gnu: sha256:823abdfac626c72dad3ce96dc2497e14669c82628a7907ae13ccb5d325356acc
+    # https://github.com/stepchowfun/docuum/releases/download/v0.26.1/docuum-aarch64-unknown-linux-musl
+    aarch64-unknown-linux-musl: sha256:21177dc78c15ce06335fee8819e3290cb24be56af232a87924ce783838dc389c
+    # https://github.com/stepchowfun/docuum/releases/download/v0.26.1/docuum-x86_64-unknown-linux-musl
+    x86_64-unknown-linux-musl: sha256:aa70441da7d39a8812bce30b26853024cc27731254a2b5cc3449d71867d324ee
+    # https://github.com/stepchowfun/docuum/releases/download/v0.26.1/docuum-aarch64-pc-windows-msvc.exe
+    aarch64-pc-windows-msvc: sha256:534b85d92b3c8ebbeeba13d537ae827f5d07fb82b1288ce861da4ff23ee36c62
+    # https://github.com/stepchowfun/docuum/releases/download/v0.26.1/docuum-x86_64-pc-windows-msvc.exe
+    x86_64-pc-windows-msvc: sha256:affb431f6d2c7a2cafaafa2df7c0625289d567052aedfb7ee49991dffae8ed4a
+  '0.27.0':
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.0/docuum-aarch64-apple-darwin
+    aarch64-apple-darwin: sha256:41e0f370538187b1d7ad3fd2ab12739524b5d7a9f4e504523d26da8f2a6092e9
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.0/docuum-x86_64-apple-darwin
+    x86_64-apple-darwin: sha256:2a8318450937895bdf9d299447360085015f3d66ef2ee720a1c53e634da9affe
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.0/docuum-aarch64-unknown-linux-gnu
+    aarch64-unknown-linux-gnu: sha256:0579d5fe688072f9da7d2baa11bf1172e02dabd18db166e86608a9c000de366b
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.0/docuum-x86_64-unknown-linux-gnu
+    x86_64-unknown-linux-gnu: sha256:e73c2aef17c1f7f5b70e854b0c9d245914f5cf0fc8d489209fe3230b28204734
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.0/docuum-aarch64-unknown-linux-musl
+    aarch64-unknown-linux-musl: sha256:48301a029baacaed671ea9105f598b5e998be4cef0f334436bf0e6eb34711b1f
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.0/docuum-x86_64-unknown-linux-musl
+    x86_64-unknown-linux-musl: sha256:891a9be67a0aab3efa09b79b6460acc3a86faa6c715f87f48800e9b7e9fe3a98
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.0/docuum-aarch64-pc-windows-msvc.exe
+    aarch64-pc-windows-msvc: sha256:1f4834be2e24df180ef83af61431aaf14c2904fd7dd4cb55f064c91e2e7aeea3
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.0/docuum-x86_64-pc-windows-msvc.exe
+    x86_64-pc-windows-msvc: sha256:ddbbf0bda9f508d68210e2dc8167399b8d35486ff53fab561357dab2a551bccd
+  '0.27.1':
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.1/docuum-aarch64-apple-darwin
+    aarch64-apple-darwin: sha256:3945b32b17d4bf6eb0e4b22d57a66cd438ef8477ddc0d57a4f6e767e26902899
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.1/docuum-x86_64-apple-darwin
+    x86_64-apple-darwin: sha256:c1d3dcf3c57c53b50e828f1cfeaecbed819074c511aff22d7c479f7408b27a5c
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.1/docuum-aarch64-unknown-linux-gnu
+    aarch64-unknown-linux-gnu: sha256:0d321e566c6338eb9895ed612410f971de30678ae37bc333a70f652bef83d2f8
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.1/docuum-x86_64-unknown-linux-gnu
+    x86_64-unknown-linux-gnu: sha256:6a03d668d3b7866e50bb7807954508a9490201f860e321f23d5e3aad2af57bfb
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.1/docuum-aarch64-unknown-linux-musl
+    aarch64-unknown-linux-musl: sha256:db7579e4031eb0dfbdc7626bac8e2b90d16d4982a410dcc93bbf16b6daf82c6f
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.1/docuum-x86_64-unknown-linux-musl
+    x86_64-unknown-linux-musl: sha256:7f1d5d3f4c0d6a0e8c73c48fd543cee277df83ba7cc025c515fa1079971c97f5
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.1/docuum-aarch64-pc-windows-msvc.exe
+    aarch64-pc-windows-msvc: sha256:b3119f25967e33c1ddc9e612a5c0a4fef560692aa60c3afcbdfc9c24e163975c
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.1/docuum-x86_64-pc-windows-msvc.exe
+    x86_64-pc-windows-msvc: sha256:e9c598d378a2f9bd8bf677af02ffc318e372ae9d31faac3de7b4b527fedfafb3
+  '0.27.2':
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.2/docuum-aarch64-apple-darwin
+    aarch64-apple-darwin: sha256:50b0cf54a7f550530605407acf4777ce240d30720a0d24a58d61af592c5d33d7
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.2/docuum-x86_64-apple-darwin
+    x86_64-apple-darwin: sha256:9be749c71587cfc54c9f871006bfc5202267c9d615cb8ff5e44823927c2d49c8
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.2/docuum-aarch64-unknown-linux-gnu
+    aarch64-unknown-linux-gnu: sha256:0f55cf67f60a51a8fe53900e52889d32316f05e55b4331748ff342c6d624c950
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.2/docuum-x86_64-unknown-linux-gnu
+    x86_64-unknown-linux-gnu: sha256:1b021cf2be361697ba1bd5bd9d9d904e4b463e2cc7ada1894767bdbd6c96b418
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.2/docuum-aarch64-unknown-linux-musl
+    aarch64-unknown-linux-musl: sha256:9e0773d826fcddca0da7949149a97dc460e4619e9e4a1a2b8840b38ba6504c2b
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.2/docuum-x86_64-unknown-linux-musl
+    x86_64-unknown-linux-musl: sha256:c87a561d492b687fd020d0a9b243706f2ab8f3f2505f4716b14690fdd0e8e30b
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.2/docuum-aarch64-pc-windows-msvc.exe
+    aarch64-pc-windows-msvc: sha256:a894999f0d3ab5426d473bf1fe6f13b5e1342a957e770b59aabff70d43cec865
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.2/docuum-x86_64-pc-windows-msvc.exe
+    x86_64-pc-windows-msvc: sha256:6e90aa60728e2acca0da4f59066b4ade54c36589689816cbca469fa4728289f8
+  '0.27.3':
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.3/docuum-aarch64-apple-darwin
+    aarch64-apple-darwin: sha256:53348f82e1dfe6fe0299fe622b64149156c80b9b15fddec1ecfe2958b06bf734
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.3/docuum-x86_64-apple-darwin
+    x86_64-apple-darwin: sha256:2b6de78609b6869e0cc4f46791e2f4ab31b0acf548fa5259c0ad706be1794d3f
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.3/docuum-aarch64-unknown-linux-gnu
+    aarch64-unknown-linux-gnu: sha256:8f66d5a1d110d28e64bc240c5714c2d4dcd77bebe34a01b9e8c5906e5f520afc
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.3/docuum-x86_64-unknown-linux-gnu
+    x86_64-unknown-linux-gnu: sha256:1a572e9ebeefe9e91ff576731e357224a0d143e38443faa07d3251d3bd54bdfe
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.3/docuum-aarch64-unknown-linux-musl
+    aarch64-unknown-linux-musl: sha256:363b1db9cad942ae48bf3093c7195ed05576b36f0d227a5f2c979be59b8e1cb7
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.3/docuum-x86_64-unknown-linux-musl
+    x86_64-unknown-linux-musl: sha256:1c85c2b2341470ff4d631e33a56b4b86793c8250bd7b9e8efba3f8ba3cad518b
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.3/docuum-aarch64-pc-windows-msvc.exe
+    aarch64-pc-windows-msvc: sha256:114c1bcd02c11cccd86e84712f2a7308be6f13895f84620a32e25ba6539287f2
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.3/docuum-x86_64-pc-windows-msvc.exe
+    x86_64-pc-windows-msvc: sha256:1fa3e59f332a8781a5f814a5a42e847db1e110a4f3b2a1bbce31174dba7a076e
+  '0.27.4':
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-aarch64-apple-darwin
+    aarch64-apple-darwin: sha256:925bd6a19bc6b9e420ab5c3d7f50b8329d5337f3f96378674fb97923da652c4f
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-x86_64-apple-darwin
+    x86_64-apple-darwin: sha256:474ce498acdaecc0454119b0d85706034aeec60eea0a5003162844ea3eadccb4
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-aarch64-unknown-linux-gnu
+    aarch64-unknown-linux-gnu: sha256:57a6907b4d2cce0c3df19ed96bc4e3805eed253a4341656967c2afb8f1bb961f
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-x86_64-unknown-linux-gnu
+    x86_64-unknown-linux-gnu: sha256:6b3fab07a8a3c23427df02fc85ab98f2c0c35a8f877794a7d6c87887b5990812
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-aarch64-unknown-linux-musl
+    aarch64-unknown-linux-musl: sha256:fd844f0fcb54d64a8d0ce6791e6c9f2aaa2c40daa49af368d26563fd36a121fa
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-x86_64-unknown-linux-musl
+    x86_64-unknown-linux-musl: sha256:dd2dd32cf5e79b04fdb7dd08d6dc40ff8b1cfa576072b0423c38b2c8b5414f49
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-aarch64-pc-windows-msvc.exe
+    aarch64-pc-windows-msvc: sha256:5006bd8c3af483ac2af08cea4318cf88834956e5cd28f4720cd3c388c3425390
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-x86_64-pc-windows-msvc.exe
+    x86_64-pc-windows-msvc: sha256:e67d10b578308a381416777092924684cd4d4314dd43b4f04a79f2be8780d143
