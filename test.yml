@@ -4,17 +4,21 @@
   vars:
     docker_engine_manage_service: false
     docuum_config:
-#      enabled: true
-#      activate: true
-      enabled: false
+      # enabled creates the service account the unit and env dir are owned by;
+      # activate stays off since test containers do not run systemd
+      enabled: true
       activate: false
       threshold: 100GB
-  roles:
-    - role: andrewrothstein.docker_engine
-    - role: '{{ playbook_dir }}'
   tasks:
+    - name: Installing andrewrothstein.docker_engine
+      ansible.builtin.include_role:
+        name: andrewrothstein.docker_engine
+    - name: Installing andrewrothstein.docuum
+      ansible.builtin.include_role:
+        name: '{{ playbook_dir }}'
     - name: Executing 'docuum --version'
       ansible.builtin.command: /usr/local/bin/docuum --version
+      changed_when: false
       register: docuum_test_output
     - name: Output from 'docuum --version'
       ansible.builtin.debug:
