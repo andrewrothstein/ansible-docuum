@@ -40,6 +40,6 @@ dl_ver() {
     dl "$app" "$ver" pc-windows-msvc x86_64 .exe
 }
 
-for v in "${@:-0.27.4}"; do
+for v in "${@:-0.27.5}"; do
     dl_ver docuum "$v"
 done

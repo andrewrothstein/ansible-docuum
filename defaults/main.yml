@@ -1,6 +1,6 @@
 ---
 # defaults file for docuum
-docuum_ver: 0.27.4
+docuum_ver: 0.27.5
 docuum_os_map:
   Linux: unknown-linux
   Windows: pc-windows-msvc
@@ -213,3 +213,20 @@ docuum_checksums:
     aarch64-pc-windows-msvc: sha256:5006bd8c3af483ac2af08cea4318cf88834956e5cd28f4720cd3c388c3425390
     # https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-x86_64-pc-windows-msvc.exe
     x86_64-pc-windows-msvc: sha256:e67d10b578308a381416777092924684cd4d4314dd43b4f04a79f2be8780d143
+  '0.27.5':
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-aarch64-apple-darwin
+    aarch64-apple-darwin: sha256:b4e6e94625846028ab9faa12e701cddf20cca0210d14de332408580db1671a75
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-x86_64-apple-darwin
+    x86_64-apple-darwin: sha256:f116a390a19d57ca3765cbc1d5f32ce0e0afe39ab47b6bfca3132d67815362d1
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-aarch64-unknown-linux-gnu
+    aarch64-unknown-linux-gnu: sha256:6f52807cb9421d92508e1ecbdd0cdd0f84eb5e343f22f8598e4be20be8ed8d2c
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-x86_64-unknown-linux-gnu
+    x86_64-unknown-linux-gnu: sha256:1cf78a2f0cfc367e37878db8a123054cea6d19899d640bca841c4fdd877bbed2
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-aarch64-unknown-linux-musl
+    aarch64-unknown-linux-musl: sha256:dae0f4a630654f0f4d6550dce05a0769984dfa8560d11ad5e22c004607573a4f
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-x86_64-unknown-linux-musl
+    x86_64-unknown-linux-musl: sha256:f898f6a8b75fb9f1a8b47dbbb78c304ad31cd12c81336dfdb87fa75c67bbc860
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-aarch64-pc-windows-msvc.exe
+    aarch64-pc-windows-msvc: sha256:61a456a44a683450e54fe7279c2230976ccc13a5c9ce893246caab8a20fef217
+    # https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-x86_64-pc-windows-msvc.exe
+    x86_64-pc-windows-msvc: sha256:de723c6435b85d4dafef071cac84bfc0065e7f8aa9bc9cf0e9593f6c4b225988
