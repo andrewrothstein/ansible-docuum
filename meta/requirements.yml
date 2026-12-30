@@ -1,3 +1,7 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# v3.3.1
 - name: andrewrothstein.systemd_service
-  version: v3.3.0
+  src: https://github.com/andrewrothstein/ansible-systemd_service.git
+  scm: git
+  version: 7468a6409033700af9de5b023ba0cdb4167b246c

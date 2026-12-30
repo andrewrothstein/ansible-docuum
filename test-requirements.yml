@@ -1,3 +1,7 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# v0.4.3
 - name: andrewrothstein.docker_engine
-  version: v0.4.2
+  src: https://github.com/andrewrothstein/ansible-docker_engine.git
+  scm: git
+  version: eb676d96b9f08005d88beb2cabb6c6e382df34e9
